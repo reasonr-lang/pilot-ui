@@ -1,6 +1,6 @@
 # Pilot: UI
 
-The UI developers' part: implementations of the model's own primitives. `web/` is React; `mobile/` (React Native) comes with mobile apps. The model ([pilot-model](https://github.com/tycheg/pilot-model)) is read, not edited: `make deps` checks out the version the primitives are built against (`MODEL` in the Makefile) into `.deps/pilot-model` and puts its modules into the module cache; `PILOT_MODEL=<a checkout>` takes another one.
+The UI developers' part: implementations of the model's own primitives. `web/` is React; `mobile/` is the Driver and Rider apps for phones on React Native (Expo), the same interfaces in `mobile/types`. The model ([pilot-model](https://github.com/tycheg/pilot-model)) is read, not edited: `make deps` checks out the version the primitives are built against (`MODEL` in the Makefile) into `.deps/pilot-model` and puts its modules into the module cache; `PILOT_MODEL=<a checkout>` takes another one.
 
 Implementations are grouped by design system, a catalog each, and inside a catalog by bounded context: `<Primitive>.tsx` implements a shared primitive (the model's `src/primitives/` or the standard catalog), `<Context>/<Primitive>.tsx` a context's own (`Booking/RideMap.tsx` is `Booking.RideMap`). Every implementation has its `<Primitive>.test.tsx` and takes the props generated from the model.
 
@@ -15,6 +15,8 @@ Implementations are grouped by design system, a catalog each, and inside a catal
 | `theya`: the Rider app's catalog on the Theya design system (`vendor/theya`, the `fareline` theme of `theme/`), the standard catalog's primitives and the shared own ones, its shell and sign-in screen | `web/catalogs/theya/` |
 | Booking's rider map and ride sheet: `RideMap`, `RideRequest`, `ClassOptions`, `RiderPayment`, `AlertsPrompt` | `theya/Booking/` |
 | Payments' `CardForm` on Theya | `theya/Payments/CardForm.tsx` |
+| The apps for phones (plan 0044): the Driver app (the shift, the offer, the trip, the position reported in the background, the documents photographed) and the Rider app (the map with the ride sheet); one catalog over the standard mobile one: `LocationReport`, `Money`, `PushToken`, Booking's `RideMap`, `RideRequest`, `ClassOptions`, `RiderPayment`, `AlertsPrompt` on MapLibre React Native, Payments' `CardForm`; `reasonr-mobile.json` lists them for the engine's check | `mobile/` |
+| Own `LocationReport` (`primitives/location.rr`): the device's position for the driver's shift — the browser's while the page is open | `antd/LocationReport.tsx` |
 | Primitive interfaces generated from the model (`reasonr build --ui-types`): `index.ts` (shared primitives, `PrimitiveProps`) and a file per bounded context (its types and its primitives' props under short names) | `web/types/` |
 
 ```sh

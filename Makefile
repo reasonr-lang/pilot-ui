@@ -10,14 +10,18 @@ MODEL ?= v0.7.6
 PILOT_MODEL ?= .deps/pilot-model
 export PILOT_MODEL := $(abspath $(PILOT_MODEL))
 
-.PHONY: all check deps tools
+.PHONY: all check deps tools mobile-build test-mobile
 
 all: check
 
 # The interfaces from the model match the committed ones, typecheck of the
-# implementations, their tests, the build into web/dist.
+# implementations, their tests, the build into web/dist; for the apps for
+# phones in mobile/ the same, and the primitives they implement
+# (reasonr-mobile.json, the engine's check).
 check:
 	cd web && npm ci --no-audit --no-fund && npm run types && git add -N types && git diff --exit-code -- types && npm run typecheck && npm test && npm run build
+	cd mobile && npm ci --no-audit --no-fund && npm run types && git add -N types && git diff --exit-code -- types && npm run typecheck && npm test \
+	  && npm run manifest && git diff --exit-code -- reasonr-mobile.json
 
 deps:
 	if [ "$(PILOT_MODEL)" = "$(CURDIR)/.deps/pilot-model" ]; then \
@@ -28,3 +32,14 @@ deps:
 tools:
 	go install github.com/tycheg/reasonr-compiler/cmd/reasonr@$(COMPILER)
 	go install github.com/tycheg/reasonr-dist/cmd/reasonrd@$(REASONR)
+
+# The Driver app's build for the Android emulator (APP=Rider: the Rider's)
+# and the pilot's tests through it (reasonrd mobile install once; the
+# emulator running). Either build opens either app's screens in the tests.
+APP ?= Driver
+mobile-build:
+	cd mobile && APP=$(APP) npm run build -- --platform android
+
+test-mobile: mobile-build
+	cd "$(PILOT_MODEL)" && reasonrd test --driver mobile --app $(CURDIR)/mobile/build/app.apk \
+	  --scheme $(if $(filter Rider,$(APP)),fareline,fareline-driver) src

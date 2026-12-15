@@ -648,6 +648,18 @@ export interface ListInputProps<T> {
   rr: RR;
 }
 
+export interface LocationReportProps {
+  submit(): Promise<boolean>;
+  busy: boolean;
+  errors: string[];
+  errorNames: string[];
+  values: Record<string, unknown>;
+  setValue(field: string, value: unknown): void;
+  caption?: string;
+  children: Item[];
+  rr: RR;
+}
+
 export interface PointInputProps<V> {
   value?: V;
   onChange(value: V | undefined): void;
@@ -746,6 +758,7 @@ export interface PrimitiveProps {
   "Booking.AlertsPrompt": Booking.AlertsPromptProps;
   "Payments.CardForm": Payments.CardFormProps;
   "Telephony.Softphone": Telephony.SoftphoneProps<any>;
+  LocationReport: LocationReportProps;
   PointInput: PointInputProps<any>;
   Money: MoneyProps;
   PushToken: PushTokenProps;
