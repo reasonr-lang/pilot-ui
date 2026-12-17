@@ -25,6 +25,35 @@ export interface NewDriverRow {
   lastRideAt: string | null;
 }
 
+export interface DriverRow {
+  day: string;
+  driverName: string;
+  callSign: string;
+  rides: number;
+  ahead: number;
+  cash: number;
+  card: number;
+  account: number;
+  fares: string;
+  commission: string;
+  passes: string;
+  topUps: string;
+  deposits: string;
+  payouts: string;
+  earned: string;
+  declined: number;
+  lapsed: number;
+  unconfirmed: number;
+  minutes: number;
+}
+
+export interface UtilizationRow {
+  callSign: string;
+  driverName: string;
+  busy: number;
+  onDuty: number;
+}
+
 export interface Week {
   rides: number;
   fares: string;
@@ -35,19 +64,23 @@ export interface Week {
   days: Array<DriverRow>;
 }
 
-export interface DayClass {
-  day: string;
-  classCode: string;
+export interface Period {
+  from: string;
+  to: string;
 }
 
 export interface RideDayRow {
-  title: string;
   day: string;
   classCode: string;
   booked: number;
   completed: number;
   cancelled: number;
   revenue: string;
+}
+
+export interface StageRow {
+  stage: string;
+  rides: number;
 }
 
 export type RideOutcome = "booked" | "assigned" | "completed" | "cancelled";
@@ -86,51 +119,4 @@ export interface AccountOption {
 export interface RoleGrants {
   permissions: Array<string>;
   scopes: Array<string>;
-}
-
-export interface Tally {
-  rides: number;
-  ahead: number;
-  cash: number;
-  card: number;
-  account: number;
-  fares: string;
-  commission: string;
-  passes: string;
-  topUps: string;
-  deposits: string;
-  payouts: string;
-  earned: string;
-  declined: number;
-  lapsed: number;
-  unconfirmed: number;
-  minutes: number;
-}
-
-export interface DriverPeriod {
-  driver: string;
-  day: string;
-}
-
-export interface DriverRow {
-  title: string;
-  day: string;
-  driverName: string;
-  callSign: string;
-  rides: number;
-  ahead: number;
-  cash: number;
-  card: number;
-  account: number;
-  fares: string;
-  commission: string;
-  passes: string;
-  topUps: string;
-  deposits: string;
-  payouts: string;
-  earned: string;
-  declined: number;
-  lapsed: number;
-  unconfirmed: number;
-  minutes: number;
 }
