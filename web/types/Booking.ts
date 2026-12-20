@@ -243,7 +243,7 @@ export interface MemberTerms {
   phone: string;
 }
 
-export type RideRidesSort = "bookedAtDesc" | "bookedAt" | "riderName" | "riderNameDesc" | "classCode" | "classCodeDesc" | "fare" | "fareDesc" | "status" | "statusDesc";
+export type RideRidesSort = "bookedAtDesc" | "bookedAt" | "classCode" | "classCodeDesc" | "fare" | "fareDesc" | "status" | "statusDesc";
 
 export interface PreparedRideRequest {
   from: Array<Place>;

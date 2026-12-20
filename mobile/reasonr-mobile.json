@@ -9,6 +9,7 @@
     "DateInput",
     "DateTime",
     "DateTimeInput",
+    "DevicePushToken",
     "DurationInput",
     "Edit",
     "EntityPicker",
@@ -49,10 +50,10 @@
     "Booking.RideMap",
     "Booking.RideRequest",
     "Booking.RiderPayment",
+    "DevicePushToken",
     "LocationReport",
     "Money",
-    "Payments.CardForm",
-    "DevicePushToken"
+    "Payments.CardForm"
   ],
   "apps": {}
 }

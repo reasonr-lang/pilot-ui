@@ -127,9 +127,9 @@ export interface EmployeeName {
 
 export type BaseBasesSort = "name" | "nameDesc" | "address" | "addressDesc";
 
-export type EmployeeStaffSort = "name" | "nameDesc" | "status" | "statusDesc";
+export type EmployeeStaffSort = "joinedAtDesc" | "joinedAt" | "status" | "statusDesc";
 
-export type InvitationInvitationsSort = "invitedAtDesc" | "invitedAt" | "name" | "nameDesc" | "status" | "statusDesc";
+export type InvitationInvitationsSort = "invitedAtDesc" | "invitedAt" | "status" | "statusDesc";
 
 export type RoleRolesSort = "name" | "nameDesc";
 

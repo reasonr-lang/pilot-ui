@@ -57,6 +57,10 @@ export interface OwnerDetails {
   linked: boolean;
 }
 
+export interface OwnerFound {
+  ownerId: string | null;
+}
+
 export interface RoleGrants {
   permissions: Array<string>;
   scopes: Array<string>;
@@ -132,6 +136,10 @@ export interface PreparedVehicleClassAdd {
 
 export interface PreparedVehicleClassChange {
   g: GroupState;
+}
+
+export interface PreparedAccountClaimOwner {
+  found: OwnerFound;
 }
 
 export interface PreparedVehicleAdd {

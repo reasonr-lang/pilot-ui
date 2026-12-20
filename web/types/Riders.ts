@@ -105,7 +105,7 @@ export interface VoucherTerms {
   discount: number;
 }
 
-export type RiderRidersSort = "joinedAtDesc" | "name" | "nameDesc" | "points" | "pointsDesc";
+export type RiderRidersSort = "joinedAtDesc" | "points" | "pointsDesc";
 
 export interface PreparedRiderSavePlace {
   found: Array<SavedPlace>;

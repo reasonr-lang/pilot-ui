@@ -137,7 +137,7 @@ export interface StaffBases {
   bases: Array<string>;
 }
 
-export type DriverDriversSort = "appliedAtDesc" | "appliedAt" | "callSign" | "callSignDesc" | "name" | "nameDesc" | "status" | "statusDesc";
+export type DriverDriversSort = "appliedAtDesc" | "appliedAt" | "callSign" | "callSignDesc" | "status" | "statusDesc";
 
 export interface PreparedDriverApprove {
   b: BaseState;
