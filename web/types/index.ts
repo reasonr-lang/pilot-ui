@@ -602,6 +602,7 @@ export interface FileInputProps {
   onChange(value: unknown | undefined): void;
   error?: string;
   type?: string;
+  uploadFor?: string;
   caption?: string;
   children?: Item[];
   rr: RR;
@@ -612,6 +613,7 @@ export interface FilesInputProps {
   onChange(value: Array<unknown> | undefined): void;
   error?: string;
   type?: string;
+  uploadFor?: string;
   caption?: string;
   children?: Item[];
   rr: RR;
@@ -638,6 +640,16 @@ export interface CountryInputProps {
 }
 
 export interface PhoneInputProps {
+  value?: string;
+  onChange(value: string | undefined): void;
+  error?: string;
+  type?: string;
+  caption?: string;
+  children?: Item[];
+  rr: RR;
+}
+
+export interface DevicePushTokenProps {
   value?: string;
   onChange(value: string | undefined): void;
   error?: string;
@@ -774,16 +786,6 @@ export interface MoneyProps {
   rr: RR;
 }
 
-export interface PushTokenProps {
-  value?: string;
-  onChange(value: string | undefined): void;
-  error?: string;
-  type?: string;
-  caption?: string;
-  children?: Item[];
-  rr: RR;
-}
-
 /** The props of every primitive by its full name. */
 export interface PrimitiveProps {
   Menu: MenuProps;
@@ -844,6 +846,7 @@ export interface PrimitiveProps {
   ZoneInput: ZoneInputProps;
   CountryInput: CountryInputProps;
   PhoneInput: PhoneInputProps;
+  DevicePushToken: DevicePushTokenProps;
   ColorInput: ColorInputProps;
   MoneyInput: MoneyInputProps;
   WeekScheduleInput: WeekScheduleInputProps<any>;
@@ -863,5 +866,4 @@ export interface PrimitiveProps {
   LocationReport: LocationReportProps;
   PointInput: PointInputProps<any>;
   Money: MoneyProps;
-  PushToken: PushTokenProps;
 }

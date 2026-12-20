@@ -1,11 +1,11 @@
-// PushToken (primitives/push.rr of the model): the token this phone's
+// DevicePushToken (primitives/push.rr of the model): the token this phone's
 // notifications go to. Pushes to the stores' services wait for their
 // accounts (plan 0044, M8): until then the phone keeps a token of its own,
 // which the model's Push fake takes, as a browser without a push key does.
 import { useEffect } from "react";
 import { Text, View } from "react-native";
 import { labelProps, randomUUID, tokens } from "@tycheg/reasonr-mobile";
-import type { PushTokenProps } from "../types";
+import type { DevicePushTokenProps } from "../types";
 
 let kept = "";
 
@@ -15,7 +15,7 @@ export function deviceToken(): string {
   return kept;
 }
 
-export default function PushToken({ value, onChange, error, rr }: PushTokenProps) {
+export default function DevicePushToken({ value, onChange, error, rr }: DevicePushTokenProps) {
   useEffect(() => {
     // Only an untouched field asks the phone: an empty one set on purpose
     // stays empty (the engine says the token is required).

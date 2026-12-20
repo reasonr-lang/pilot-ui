@@ -52,7 +52,7 @@
     "LocationReport",
     "Money",
     "Payments.CardForm",
-    "PushToken"
+    "DevicePushToken"
   ],
   "apps": {}
 }

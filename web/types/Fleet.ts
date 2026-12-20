@@ -45,6 +45,18 @@ export interface BaseOption {
   name: string;
 }
 
+export interface OwnerRow {
+  ownerId: string;
+  name: string;
+  linked: boolean;
+}
+
+export interface OwnerDetails {
+  ownerId: string;
+  ownerName: string;
+  linked: boolean;
+}
+
 export interface RoleGrants {
   permissions: Array<string>;
   scopes: Array<string>;
