@@ -120,3 +120,13 @@ export interface RoleGrants {
   permissions: Array<string>;
   scopes: Array<string>;
 }
+
+export interface DayKey {
+  day: string;
+}
+
+export interface DayTotals {
+  day: string;
+  booked: number;
+  completed: number;
+}

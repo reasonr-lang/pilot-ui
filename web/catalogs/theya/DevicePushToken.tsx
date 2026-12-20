@@ -1,13 +1,13 @@
-// PushToken on Theya (primitives/push.rr of the model): the token the
+// DevicePushToken on Theya (primitives/push.rr of the model): the token the
 // device's notifications go to — the browser's push subscription with the
 // company's push key, otherwise a token the device keeps.
 import { useContext, useEffect, useState } from "react";
 import { deviceToken, pushKey, subscription } from "../../lib/device";
 import { ScreenContext } from "@tycheg/reasonr-runtime";
-import type { PushTokenProps } from "../../types";
+import type { DevicePushTokenProps } from "../../types";
 import { TokenGate } from "./ui";
 
-export default function PushToken({ value, onChange, error, rr }: PushTokenProps) {
+export default function DevicePushToken({ value, onChange, error, rr }: DevicePushTokenProps) {
   const [problem, setProblem] = useState("");
   const screen = useContext(ScreenContext);
   const gate = useContext(TokenGate);

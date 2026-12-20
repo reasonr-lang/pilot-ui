@@ -89,6 +89,7 @@ export interface RideEvent {
   text: string;
   at: string;
   args: Record<string, string>;
+  by: string;
 }
 
 export interface RoleGrants {

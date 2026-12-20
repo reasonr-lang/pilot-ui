@@ -1,4 +1,4 @@
-// PushToken is Fareline's own primitive (primitives/push.rr of the model):
+// DevicePushToken is Fareline's own primitive (primitives/push.rr of the model):
 // the token the device's notifications go to. With the company's push key
 // (the engine's ingress.ui.push_key, else the build's VITE_PUSH_KEY) and
 // the app's service worker it is
@@ -6,13 +6,13 @@
 // device keeps, which the Push fake takes. The store apps give their own.
 import { Space, Typography } from "antd";
 import { useContext, useEffect, useState } from "react";
-import type { PushTokenProps } from "../../types";
+import type { DevicePushTokenProps } from "../../types";
 import { deviceToken, pushKey, subscription } from "../../lib/device";
 import { ScreenContext } from "@tycheg/reasonr-runtime";
 
 export { deviceToken, storageKey } from "../../lib/device";
 
-export default function PushToken({ value, onChange, error, rr }: PushTokenProps) {
+export default function DevicePushToken({ value, onChange, error, rr }: DevicePushTokenProps) {
   const [problem, setProblem] = useState("");
   const screen = useContext(ScreenContext);
   useEffect(() => {

@@ -11,11 +11,11 @@ import RiderPayment from "./Booking/RiderPayment";
 import LocationReport from "./LocationReport";
 import Money from "./Money";
 import CardForm from "./Payments/CardForm";
-import PushToken from "./PushToken";
+import DevicePushToken from "./DevicePushToken";
 
 // A context's own primitive is registered by its full name (Booking.RideMap).
 export const primitives: Registry = {
-  ...std, LocationReport, Money, PushToken,
+  ...std, LocationReport, Money, DevicePushToken,
   "Booking.AlertsPrompt": AlertsPrompt, "Booking.ClassOptions": ClassOptions, "Booking.RideMap": RideMap,
   "Booking.RideRequest": RideRequest, "Booking.RiderPayment": RiderPayment, "Payments.CardForm": CardForm,
 };
