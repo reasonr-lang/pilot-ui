@@ -11,6 +11,7 @@ vi.mock("../../lib/device", () => ({
   env: {},
   deviceToken: () => "web-0123",
   subscription: () => Promise.resolve(null),
+  pushKey: () => "",
 }));
 
 afterEach(cleanup);

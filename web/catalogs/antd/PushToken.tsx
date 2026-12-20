@@ -1,23 +1,26 @@
 // PushToken is Fareline's own primitive (primitives/push.rr of the model):
 // the token the device's notifications go to. With the company's push key
-// (VITE_PUSH_KEY, a VAPID public key) and the app's service worker it is
+// (the engine's ingress.ui.push_key, else the build's VITE_PUSH_KEY) and
+// the app's service worker it is
 // the browser's push subscription; without them, in test mode, a token the
 // device keeps, which the Push fake takes. The store apps give their own.
 import { Space, Typography } from "antd";
-import { useEffect, useState } from "react";
+import { useContext, useEffect, useState } from "react";
 import type { PushTokenProps } from "../../types";
-import { deviceToken, env, subscription } from "../../lib/device";
+import { deviceToken, pushKey, subscription } from "../../lib/device";
+import { ScreenContext } from "@tycheg/reasonr-runtime";
 
 export { deviceToken, storageKey } from "../../lib/device";
 
 export default function PushToken({ value, onChange, error, rr }: PushTokenProps) {
   const [problem, setProblem] = useState("");
+  const screen = useContext(ScreenContext);
   useEffect(() => {
     // Only an untouched field asks the device: an empty one set on purpose
     // stays empty (the engine says the token is required).
     if (value !== undefined && value !== null) return;
     let stopped = false;
-    subscription(env.VITE_PUSH_KEY ?? "")
+    subscription(pushKey(screen?.manifest))
       .catch((err: unknown) => {
         setProblem(`The browser did not subscribe: ${String(err)}`);
         return null;

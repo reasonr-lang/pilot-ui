@@ -2,12 +2,14 @@
 // device's notifications go to — the browser's push subscription with the
 // company's push key, otherwise a token the device keeps.
 import { useContext, useEffect, useState } from "react";
-import { deviceToken, env, subscription } from "../../lib/device";
+import { deviceToken, pushKey, subscription } from "../../lib/device";
+import { ScreenContext } from "@tycheg/reasonr-runtime";
 import type { PushTokenProps } from "../../types";
 import { TokenGate } from "./ui";
 
 export default function PushToken({ value, onChange, error, rr }: PushTokenProps) {
   const [problem, setProblem] = useState("");
+  const screen = useContext(ScreenContext);
   const gate = useContext(TokenGate);
   const held = !!gate && !gate.armed;
   useEffect(() => {
@@ -16,7 +18,7 @@ export default function PushToken({ value, onChange, error, rr }: PushTokenProps
     // stays empty (the engine says the token is required).
     if (value !== undefined && value !== null) return;
     let stopped = false;
-    subscription(env.VITE_PUSH_KEY ?? "")
+    subscription(pushKey(screen?.manifest))
       .catch((err: unknown) => {
         setProblem(`The browser did not subscribe: ${String(err)}`);
         return null;

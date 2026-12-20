@@ -18,6 +18,15 @@ export function deviceToken(storage: Pick<Storage, "getItem" | "setItem"> = wind
   return token;
 }
 
+/**
+ * pushKey is the company's push key: the engine's (the manifest's pushKey,
+ * ingress.ui.push_key, compiler plan 0053, U4), else the build's
+ * VITE_PUSH_KEY.
+ */
+export function pushKey(manifest: unknown): string {
+  return (manifest as { pushKey?: string } | undefined)?.pushKey || env.VITE_PUSH_KEY || "";
+}
+
 /** The browser's push subscription, when the company has a push key and the app a service worker. */
 export async function subscription(key: string): Promise<string | null> {
   if (!key || !("serviceWorker" in navigator) || !("PushManager" in window)) return null;
