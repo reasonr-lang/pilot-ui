@@ -14,8 +14,8 @@ function memory() {
 }
 
 describe("Fareline DevicePushToken", () => {
-  it("is the platform's primitive", () => {
-    expect(std.DevicePushToken).toBeUndefined();
+  it("replaces the platform's primitive", () => {
+    expect(std.DevicePushToken).not.toBe(DevicePushToken);
     expect({ ...std, ...own }.DevicePushToken).toBe(DevicePushToken);
   });
 
