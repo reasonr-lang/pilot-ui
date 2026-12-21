@@ -4,7 +4,7 @@
 // which the model's Push fake takes, as a browser without a push key does.
 import { useEffect } from "react";
 import { Text, View } from "react-native";
-import { labelProps, randomUUID, tokens } from "@tycheg/reasonr-mobile";
+import { labelProps, randomUUID, tokens } from "@reasonr/mobile";
 import type { DevicePushTokenProps } from "../types";
 
 let kept = "";

@@ -1,7 +1,7 @@
 // Text on Theya: a value as text; an enumeration's value by its caption.
 import { cleanup, render } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { renderOnScreen, testRR, testScreen } from "@tycheg/reasonr-vite/testing";
+import { renderOnScreen, testRR, testScreen } from "@reasonr/vite/testing";
 import Text from "./Text";
 
 afterEach(cleanup);

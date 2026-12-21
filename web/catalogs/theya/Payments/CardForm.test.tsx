@@ -2,7 +2,7 @@
 // of Stripe's test cards.
 import { cleanup, fireEvent, render } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { testRR } from "@tycheg/reasonr-vite/testing";
+import { testRR } from "@reasonr/vite/testing";
 import { testCards } from "../../../lib/cards";
 import CardForm from "./CardForm";
 

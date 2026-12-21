@@ -2,7 +2,7 @@
 // model) on the phone: how the rider pays — in cash to the driver or by
 // card. A business account's member books in the business portal.
 import { Pressable, Text, View } from "react-native";
-import { labelProps, tokens } from "@tycheg/reasonr-mobile";
+import { labelProps, tokens } from "@reasonr/mobile";
 import type { PayBy, RiderPaymentProps } from "../../types/Booking";
 
 const ways: { value: PayBy; caption: string }[] = [

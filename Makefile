@@ -25,13 +25,13 @@ check:
 
 deps:
 	if [ "$(PILOT_MODEL)" = "$(CURDIR)/.deps/pilot-model" ]; then \
-	  rm -rf .deps/pilot-model && git clone -q --depth 1 --branch $(MODEL) https://github.com/tycheg/pilot-model .deps/pilot-model; \
+	  rm -rf .deps/pilot-model && git clone -q --depth 1 --branch $(MODEL) https://github.com/reasonr-lang/pilot-model .deps/pilot-model; \
 	fi
 	cd "$(PILOT_MODEL)" && reasonr mod download
 
 tools:
-	go install github.com/tycheg/reasonr-compiler/cmd/reasonr@$(COMPILER)
-	go install github.com/tycheg/reasonr-dist/cmd/reasonrd@$(REASONR)
+	go install github.com/reasonr-lang/reasonr-compiler/cmd/reasonr@$(COMPILER)
+	go install github.com/reasonr-lang/reasonr-dist/cmd/reasonrd@$(REASONR)
 
 # The Driver app's build for the Android emulator (APP=Rider: the Rider's)
 # and the pilot's tests through it (reasonrd mobile install once; the

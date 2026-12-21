@@ -1,7 +1,7 @@
 // Tag on Theya: an enumeration's value as a badge with its caption.
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { renderOnScreen, testRR, testScreen } from "@tycheg/reasonr-vite/testing";
+import { renderOnScreen, testRR, testScreen } from "@reasonr/vite/testing";
 import Tag from "./Tag";
 
 afterEach(cleanup);

@@ -1,8 +1,8 @@
 // The catalog of the Fareline apps for phones: the pilot's own primitives
-// over the standard catalog (@tycheg/reasonr-std-mobile), the web's own on
+// over the standard catalog (@reasonr/std-mobile), the web's own on
 // React Native. reasonr-mobile manifest lists them for the engine's check.
-import type { Registry } from "@tycheg/reasonr-mobile";
-import { primitives as std } from "@tycheg/reasonr-std-mobile";
+import type { Registry } from "@reasonr/mobile";
+import { primitives as std } from "@reasonr/std-mobile";
 import AlertsPrompt from "./Booking/AlertsPrompt";
 import ClassOptions from "./Booking/ClassOptions";
 import RideMap from "./Booking/RideMap";

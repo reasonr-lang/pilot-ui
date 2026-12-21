@@ -6,7 +6,7 @@
 import { useState } from "react";
 import { Button } from "@theya/shadcn/ui/button";
 import { TextField } from "@theya/shadcn/ui/text-field";
-import type { SignInProps } from "@tycheg/reasonr-runtime";
+import type { SignInProps } from "@reasonr/runtime";
 import { useSystemTheme } from "./shell";
 
 /** A phone number in international form: + and 8 to 15 digits. */

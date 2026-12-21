@@ -2,7 +2,7 @@
 // otherwise in the device's.
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { renderOnScreen, testRR } from "@tycheg/reasonr-vite/testing";
+import { renderOnScreen, testRR } from "@reasonr/vite/testing";
 import DateTime from "./DateTime";
 
 afterEach(cleanup);

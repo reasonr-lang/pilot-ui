@@ -1,9 +1,9 @@
 // Fareline's LocationReport: the device's position for the command.
 import { act, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { primitives as std } from "@tycheg/reasonr-std-ui";
+import { primitives as std } from "@reasonr/std-ui";
 import own from "virtual:reasonr/primitives";
-import type { RR } from "@tycheg/reasonr-runtime";
+import type { RR } from "@reasonr/runtime";
 import LocationReport from "./LocationReport";
 
 const rr: RR = { root: { "data-rr": "x" }, submit: { "data-rr": "s" }, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}) };

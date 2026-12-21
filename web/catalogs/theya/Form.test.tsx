@@ -2,7 +2,7 @@
 // full-width button.
 import { cleanup, fireEvent, render } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { testCommand } from "@tycheg/reasonr-vite/testing";
+import { testCommand } from "@reasonr/vite/testing";
 import Form from "./Form";
 
 afterEach(cleanup);

@@ -3,7 +3,7 @@
 // a failure danger, the rest in progress.
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { renderOnScreen, testRR, testScreen } from "@tycheg/reasonr-vite/testing";
+import { renderOnScreen, testRR, testScreen } from "@reasonr/vite/testing";
 import StateBadge from "./StateBadge";
 
 afterEach(cleanup);

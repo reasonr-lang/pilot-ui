@@ -1,9 +1,9 @@
 // Fareline's DevicePushToken: the device's token for notifications.
 import { render, waitFor } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
-import { primitives as std } from "@tycheg/reasonr-std-ui";
+import { primitives as std } from "@reasonr/std-ui";
 import own from "virtual:reasonr/primitives";
-import type { RR } from "@tycheg/reasonr-runtime";
+import type { RR } from "@reasonr/runtime";
 import DevicePushToken, { deviceToken, storageKey } from "./DevicePushToken";
 
 const rr: RR = { root: { "data-rr": "x" }, submit: {}, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}) };

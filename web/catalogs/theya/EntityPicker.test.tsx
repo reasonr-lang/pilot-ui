@@ -3,7 +3,7 @@
 // shows by its label, and its key is the value.
 import { cleanup, fireEvent, render, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { testRR } from "@tycheg/reasonr-vite/testing";
+import { testRR } from "@reasonr/vite/testing";
 import EntityPicker from "./EntityPicker";
 
 afterEach(cleanup);

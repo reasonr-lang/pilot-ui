@@ -6,7 +6,7 @@
 // the app the browser's own reports wait (drivenByTest).
 import { Button, Space, Typography } from "antd";
 import { useEffect, useRef, useState } from "react";
-import { drivenByTest } from "@tycheg/reasonr-runtime";
+import { drivenByTest } from "@reasonr/runtime";
 import type { LocationReportProps } from "../../types";
 
 /** every is the least time between two reports of the device. */

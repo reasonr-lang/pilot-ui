@@ -2,7 +2,7 @@
 // provider as the hint; back from it, the code the engine texted.
 import { cleanup, fireEvent, render } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import type { PhoneStep } from "@tycheg/reasonr-runtime";
+import type { PhoneStep } from "@reasonr/runtime";
 import SignIn from "./signin";
 
 afterEach(cleanup);

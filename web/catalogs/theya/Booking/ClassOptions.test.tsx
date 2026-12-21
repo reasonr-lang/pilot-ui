@@ -2,7 +2,7 @@
 // fare — the chosen one marked; they reload when the trip changes.
 import { cleanup, fireEvent, render, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { testRR } from "@tycheg/reasonr-vite/testing";
+import { testRR } from "@reasonr/vite/testing";
 import type { RideOption } from "../../../types/Booking";
 import ClassOptions from "./ClassOptions";
 import { RideContext, type RideCtx } from "./ride";

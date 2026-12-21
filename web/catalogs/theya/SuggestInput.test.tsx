@@ -2,7 +2,7 @@
 // with the suggestion's key.
 import { cleanup, fireEvent, render, waitFor, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { testRR } from "@tycheg/reasonr-vite/testing";
+import { testRR } from "@reasonr/vite/testing";
 import SuggestInput from "./SuggestInput";
 
 afterEach(cleanup);

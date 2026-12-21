@@ -1,7 +1,7 @@
 // Stack on Theya: the nodes inside, each once, in a column.
 import { cleanup, render } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { testItems, testRR } from "@tycheg/reasonr-vite/testing";
+import { testItems, testRR } from "@reasonr/vite/testing";
 import Stack from "./Stack";
 
 afterEach(cleanup);

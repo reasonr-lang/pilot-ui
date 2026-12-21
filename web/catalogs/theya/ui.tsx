@@ -1,7 +1,7 @@
 // Shared pieces of the rider catalog on Theya: errors with their UI
 // receipts (pilot plan F16), rows of a query result, field labels.
 import { createContext, useEffect, type ReactNode } from "react";
-import { receipt, type Item, type Page } from "@tycheg/reasonr-runtime";
+import { receipt, type Item, type Page } from "@reasonr/runtime";
 
 /** The rows of a query result: a page's items or a list. */
 export function rowsOf<Row>(data: Page<Row> | Row[] | undefined): Row[] {

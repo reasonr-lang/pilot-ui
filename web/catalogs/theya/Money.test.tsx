@@ -1,7 +1,7 @@
 // Money on Theya: an amount in dollars, always with its currency.
 import { cleanup, render } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { testRR } from "@tycheg/reasonr-vite/testing";
+import { testRR } from "@reasonr/vite/testing";
 import Money from "./Money";
 
 afterEach(cleanup);

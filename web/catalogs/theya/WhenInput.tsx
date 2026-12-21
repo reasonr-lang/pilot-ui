@@ -3,7 +3,7 @@
 import { ToggleGroup, ToggleGroupItem } from "@theya/shadcn/ui/toggle-group";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@theya/shadcn/ui/select";
 import { useState } from "react";
-import { locale, useLang, useT } from "@tycheg/reasonr-runtime";
+import { locale, useLang, useT } from "@reasonr/runtime";
 import type { WhenInputProps } from "../../types";
 
 const step = 15;

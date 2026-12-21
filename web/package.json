@@ -15,8 +15,8 @@
     "@tailwindcss/vite": "^4.3.5",
     "@theya/shadcn": "file:vendor/theya/theya-shadcn-0.7.2.tgz",
     "@theya/tokens": "file:vendor/theya/theya-tokens-0.7.1.tgz",
-    "@tycheg/reasonr-runtime": "^0.7.11",
-    "@tycheg/reasonr-std-ui": "^0.7.11",
+    "@reasonr/runtime": "^0.7.11",
+    "@reasonr/std-ui": "^0.7.11",
     "antd": "^6.7.2",
     "jssip": "^3.14.0",
     "maplibre-gl": "^6.20.0",
@@ -25,7 +25,7 @@
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@tycheg/reasonr-vite": "^0.7.11"
+    "@reasonr/vite": "^0.7.11"
   },
   "reasonr": {
     "default": "catalogs/antd",

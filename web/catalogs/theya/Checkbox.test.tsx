@@ -1,7 +1,7 @@
 // Checkbox on Theya: a yes or no as a switch.
 import { cleanup, fireEvent, render } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { testRR } from "@tycheg/reasonr-vite/testing";
+import { testRR } from "@reasonr/vite/testing";
 import Checkbox from "./Checkbox";
 
 afterEach(cleanup);

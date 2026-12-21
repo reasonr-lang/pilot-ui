@@ -10,7 +10,7 @@ import { Button } from "@theya/shadcn/ui/button";
 import { Spinner } from "@theya/shadcn/ui/spinner";
 import { SuccessCheck } from "@theya/shadcn/ui/success-check";
 import { Phone } from "iconoir-react";
-import { useScreen, type Item } from "@tycheg/reasonr-runtime";
+import { useScreen, type Item } from "@reasonr/runtime";
 import type { RideMapProps, RideOption, Trip } from "../../../types/Booking";
 import { RideMapView, type Point } from "./mapview";
 import { RideContext, type RideCtx } from "./ride";

@@ -3,7 +3,7 @@
 // device at once. A token emptied on purpose stays empty.
 import { cleanup, render, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { testRR } from "@tycheg/reasonr-vite/testing";
+import { testRR } from "@reasonr/vite/testing";
 import DevicePushToken from "./DevicePushToken";
 import { TokenGate } from "./ui";
 

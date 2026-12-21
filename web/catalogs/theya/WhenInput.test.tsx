@@ -2,7 +2,7 @@
 // and the next six) and a time on a 15-minute step, the past left out.
 import { cleanup, fireEvent, render } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { testRR } from "@tycheg/reasonr-vite/testing";
+import { testRR } from "@reasonr/vite/testing";
 import WhenInput from "./WhenInput";
 
 beforeEach(() => {

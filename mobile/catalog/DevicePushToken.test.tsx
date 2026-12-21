@@ -1,6 +1,6 @@
 // Fareline's DevicePushToken on the phone: the token this phone keeps.
 import { render, screen } from "@testing-library/react-native";
-import { mobileHost, type RR } from "@tycheg/reasonr-mobile";
+import { mobileHost, type RR } from "@reasonr/mobile";
 import DevicePushToken, { deviceToken } from "./DevicePushToken";
 
 const l = (s: string) => mobileHost.label(s);

@@ -2,7 +2,7 @@
 // not shown — with its actions under them; why the record is missing.
 import { cleanup, render } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { testItems, testRR } from "@tycheg/reasonr-vite/testing";
+import { testItems, testRR } from "@reasonr/vite/testing";
 import Card from "./Card";
 
 afterEach(cleanup);

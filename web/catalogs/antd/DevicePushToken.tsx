@@ -8,7 +8,7 @@ import { Space, Typography } from "antd";
 import { useContext, useEffect, useState } from "react";
 import type { DevicePushTokenProps } from "../../types";
 import { deviceToken, pushKey, subscription } from "../../lib/device";
-import { ScreenContext } from "@tycheg/reasonr-runtime";
+import { ScreenContext } from "@reasonr/runtime";
 
 export { deviceToken, storageKey } from "../../lib/device";
 

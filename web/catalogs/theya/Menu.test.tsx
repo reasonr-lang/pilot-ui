@@ -2,8 +2,8 @@
 // as one tab with the list of its screens; the open screen's tab is marked.
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { renderOnScreen, testRR, testScreen } from "@tycheg/reasonr-vite/testing";
-import type { Item } from "@tycheg/reasonr-runtime";
+import { renderOnScreen, testRR, testScreen } from "@reasonr/vite/testing";
+import type { Item } from "@reasonr/runtime";
 import Menu from "./Menu";
 
 afterEach(cleanup);

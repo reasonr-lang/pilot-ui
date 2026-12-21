@@ -4,7 +4,7 @@
 import { Button } from "@theya/shadcn/ui/button";
 import { EmptyState } from "@theya/shadcn/ui/empty-state";
 import { ListItem } from "@theya/shadcn/ui/list-item";
-import { useT, type Node } from "@tycheg/reasonr-runtime";
+import { useT, type Node } from "@reasonr/runtime";
 import type { ListProps } from "../../types";
 import { QueryErrors, rowsOf } from "./ui";
 

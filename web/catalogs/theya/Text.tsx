@@ -1,4 +1,4 @@
-import { useLabel } from "@tycheg/reasonr-runtime";
+import { useLabel } from "@reasonr/runtime";
 import type { TextProps } from "../../types";
 
 export default function Text<T>({ value, type, rr }: TextProps<T>) {

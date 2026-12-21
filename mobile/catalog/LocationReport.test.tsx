@@ -2,7 +2,7 @@
 // gets fills the command and reports it, at most every half a minute; while
 // a UI test drives the app the phone's own reports wait.
 import { fireEvent, render, screen, waitFor } from "@testing-library/react-native";
-import { mobileHost, type RR } from "@tycheg/reasonr-mobile";
+import { mobileHost, type RR } from "@reasonr/mobile";
 
 jest.mock("expo-task-manager", () => ({ isTaskDefined: () => false, defineTask: jest.fn() }));
 jest.mock("expo-location", () => ({

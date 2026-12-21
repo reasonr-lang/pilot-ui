@@ -1,7 +1,7 @@
 // Edit on Theya: a button that opens the command's form in a sheet from the bottom.
 import { cleanup, fireEvent, render, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { testCommand } from "@tycheg/reasonr-vite/testing";
+import { testCommand } from "@reasonr/vite/testing";
 import Edit from "./Edit";
 
 afterEach(cleanup);
