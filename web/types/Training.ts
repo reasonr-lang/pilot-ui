@@ -71,6 +71,7 @@ export interface TraineeRow {
   team: string;
   passedCount: number;
   examCount: number;
+  tourCount: number;
   lastAt: string | null;
 }
 
@@ -80,6 +81,12 @@ export interface TraineeCard {
   passed: Array<string>;
   passedCount: number;
   exams: Array<string>;
+  tours: Array<string>;
+}
+
+export interface TourMarks {
+  done: Array<string>;
+  skipped: Array<string>;
 }
 
 export interface AttemptRow {

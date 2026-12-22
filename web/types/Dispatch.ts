@@ -64,10 +64,6 @@ export interface JobCell {
   cell: unknown | null;
 }
 
-export interface JobUnit {
-  unitId: string | null;
-}
-
 export interface JobEvent {
   name: string;
   text: string;
@@ -119,10 +115,6 @@ export interface UnitPoint {
 export interface UnitsAway {
   found: boolean;
   minutes: number;
-}
-
-export interface UnitJob {
-  jobId: string | null;
 }
 
 export interface UnitLabel {
