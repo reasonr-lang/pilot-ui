@@ -2,7 +2,7 @@
 # make tools) and the model the primitives are built against: pilot-model
 # at the tag MODEL, checked out by make deps into .deps/pilot-model with its
 # modules in the module cache. PILOT_MODEL=<a checkout of pilot-model> takes
-# another one. The web packages (@tycheg/reasonr-*) come from npm.
+# another one. The web packages (@reasonr/*) come from npm.
 # reasonr from reasonr-compiler at COMPILER, reasonrd from reasonr-dist at REASONR.
 COMPILER ?= v0.7.11
 REASONR ?= v0.7.11
