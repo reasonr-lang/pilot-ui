@@ -4,7 +4,7 @@
 // the chosen one is outlined. They reload when the trip changes.
 import { useEffect, useState } from "react";
 import { Pressable, Text, View } from "react-native";
-import { labelProps, tokens } from "@tycheg/reasonr-mobile";
+import { labelProps, tokens } from "@reasonr/mobile";
 import type { ClassOptionsProps, RideOption } from "../../types/Booking";
 import { money } from "../../lib/money";
 import { useRide } from "./ride";

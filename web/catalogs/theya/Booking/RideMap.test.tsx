@@ -3,7 +3,7 @@
 // the ride as it goes, its car on the map while it comes and drives.
 import { cleanup, fireEvent } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { renderOnScreen, testItems, testRR, testScreen } from "@tycheg/reasonr-vite/testing";
+import { renderOnScreen, testItems, testRR, testScreen } from "@reasonr/vite/testing";
 import type { Trip } from "../../../types/Booking";
 import RideMap from "./RideMap";
 

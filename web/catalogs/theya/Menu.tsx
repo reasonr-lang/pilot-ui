@@ -7,7 +7,7 @@ import { BottomNav, BottomNavItem } from "@theya/shadcn/ui/bottom-nav";
 import { Button } from "@theya/shadcn/ui/button";
 import { ListItem } from "@theya/shadcn/ui/list-item";
 import { Bell, ChatBubbleQuestion, Clock, CreditCard, MapPin, Map as MapIcon, NavArrowRight, Phone, User, Xmark } from "iconoir-react";
-import { useScreen, type Item } from "@tycheg/reasonr-runtime";
+import { useScreen, type Item } from "@reasonr/runtime";
 import { InApp } from "./ui";
 import type { MenuProps } from "../../types";
 

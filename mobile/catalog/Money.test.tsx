@@ -1,6 +1,6 @@
 // Fareline's Money on the phone: dollars with two digits.
 import { render, screen } from "@testing-library/react-native";
-import { mobileHost, type RR } from "@tycheg/reasonr-mobile";
+import { mobileHost, type RR } from "@reasonr/mobile";
 import Money, { money } from "./Money";
 
 const l = (s: string) => mobileHost.label(s);

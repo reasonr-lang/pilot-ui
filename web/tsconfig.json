@@ -1,5 +1,5 @@
 {
-  "extends": "@tycheg/reasonr-vite/tsconfig.json",
+  "extends": "@reasonr/vite/tsconfig.json",
   "include": [
     "catalogs",
     "lib",

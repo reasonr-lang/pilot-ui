@@ -2,9 +2,9 @@
 // is open, it answers the PBX's ring by itself.
 import { act, render, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { primitives as std } from "@tycheg/reasonr-std-ui";
+import { primitives as std } from "@reasonr/std-ui";
 import own from "virtual:reasonr/primitives";
-import type { RR } from "@tycheg/reasonr-runtime";
+import type { RR } from "@reasonr/runtime";
 import Softphone, { pbxConfig, type UAFactory } from "./Softphone";
 
 const rr: RR = { root: { "data-rr": "x" }, submit: {}, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}) };

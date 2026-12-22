@@ -1,7 +1,7 @@
 // Countdown on Theya: the time left to a moment, ticking; past it, overdue.
 import { act, cleanup, render } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { testRR } from "@tycheg/reasonr-vite/testing";
+import { testRR } from "@reasonr/vite/testing";
 import Countdown, { left } from "./Countdown";
 
 beforeEach(() => {

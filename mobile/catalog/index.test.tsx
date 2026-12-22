@@ -1,5 +1,5 @@
 // The catalog: the pilot's own primitives over the standard one.
-import { primitives as std } from "@tycheg/reasonr-std-mobile";
+import { primitives as std } from "@reasonr/std-mobile";
 import { primitives } from ".";
 import LocationReport from "./LocationReport";
 import Money from "./Money";

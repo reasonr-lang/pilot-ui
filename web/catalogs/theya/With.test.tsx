@@ -2,7 +2,7 @@
 // does that); With itself shows only them, nothing of the data.
 import { cleanup, render } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { testItems, testRR } from "@tycheg/reasonr-vite/testing";
+import { testItems, testRR } from "@reasonr/vite/testing";
 import With from "./With";
 
 afterEach(cleanup);

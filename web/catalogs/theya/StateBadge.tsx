@@ -2,7 +2,7 @@
 // failure a success, a cancellation or a failure a danger, the rest in
 // progress.
 import { Badge } from "@theya/shadcn/ui/badge";
-import { useLabel } from "@tycheg/reasonr-runtime";
+import { useLabel } from "@reasonr/runtime";
 import { useValues } from "./values";
 import type { StateBadgeProps } from "../../types";
 

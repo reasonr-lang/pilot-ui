@@ -1,5 +1,5 @@
 // The values of an input's enumeration with their labels.
-import { useScreen } from "@tycheg/reasonr-runtime";
+import { useScreen } from "@reasonr/runtime";
 
 /** optional reports whether an input's type is T?: an empty one gives none. */
 export const optional = (type: unknown) => /\?$/.test(String(type ?? ""));

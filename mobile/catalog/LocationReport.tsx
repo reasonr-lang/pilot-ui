@@ -9,7 +9,7 @@ import { useEffect, useRef, useState } from "react";
 import { Pressable, Text, View } from "react-native";
 import * as Location from "expo-location";
 import * as TaskManager from "expo-task-manager";
-import { drivenByTest, labelProps, tokens } from "@tycheg/reasonr-mobile";
+import { drivenByTest, labelProps, tokens } from "@reasonr/mobile";
 import type { LocationReportProps } from "../types";
 
 /** every is the least time between two reports of the phone. */

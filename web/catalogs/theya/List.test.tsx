@@ -3,8 +3,8 @@
 // query; More reads on.
 import { cleanup, fireEvent, render, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { testRR } from "@tycheg/reasonr-vite/testing";
-import type { Node, Page, RowItem } from "@tycheg/reasonr-runtime";
+import { testRR } from "@reasonr/vite/testing";
+import type { Node, Page, RowItem } from "@reasonr/runtime";
 import List from "./List";
 
 afterEach(cleanup);

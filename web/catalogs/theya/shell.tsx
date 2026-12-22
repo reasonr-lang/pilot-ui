@@ -3,7 +3,7 @@
 // The Fareline theme (data-brand) follows the system's light or dark mode.
 // On a wide screen the app stays a phone-wide column.
 import { useEffect, type ReactNode } from "react";
-import type { ShellProps } from "@tycheg/reasonr-runtime";
+import type { ShellProps } from "@reasonr/runtime";
 import "./theya.css";
 
 /** The Fareline theme on the page, light or dark as the system is, followed live. */

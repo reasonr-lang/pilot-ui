@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ListItem } from "@theya/shadcn/ui/list-item";
 import { TextField } from "@theya/shadcn/ui/text-field";
-import type { Attrs } from "@tycheg/reasonr-runtime";
+import type { Attrs } from "@reasonr/runtime";
 
 export interface Option {
   value: string;

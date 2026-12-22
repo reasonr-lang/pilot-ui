@@ -1,4 +1,4 @@
-import { useLabel, useScreen } from "@tycheg/reasonr-runtime";
+import { useLabel, useScreen } from "@reasonr/runtime";
 import type { DateTimeProps } from "../../types";
 
 /** A moment, in the record's zone when it has one. */

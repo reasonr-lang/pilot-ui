@@ -6,7 +6,7 @@
 // summary or the cancellation, with the ride's actions under it.
 import { useMemo, useState, type ReactNode } from "react";
 import { ActivityIndicator, Pressable, ScrollView, Text, View } from "react-native";
-import { labelProps, tokens, useScreen, type Item } from "@tycheg/reasonr-mobile";
+import { labelProps, tokens, useScreen, type Item } from "@reasonr/mobile";
 import type { RideMapProps, RideOption, Trip } from "../../types/Booking";
 import { money } from "../../lib/money";
 import { RideMapView } from "./mapview";

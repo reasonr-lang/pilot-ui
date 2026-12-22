@@ -2,7 +2,7 @@
 // shows its screens' links.
 import { cleanup, render } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { testItems, testRR } from "@tycheg/reasonr-vite/testing";
+import { testItems, testRR } from "@reasonr/vite/testing";
 import MenuGroup from "./MenuGroup";
 
 afterEach(cleanup);

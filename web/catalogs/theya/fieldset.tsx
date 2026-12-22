@@ -1,6 +1,6 @@
 // The inputs of a form one under another, each with its label above it.
 import { Label } from "@theya/shadcn/ui/label";
-import type { Item } from "@tycheg/reasonr-runtime";
+import type { Item } from "@reasonr/runtime";
 
 export function Fieldset({ children }: { children?: Item[] }) {
   return (

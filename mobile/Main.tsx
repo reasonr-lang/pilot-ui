@@ -6,8 +6,8 @@
 import Constants from "expo-constants";
 import * as ImagePicker from "expo-image-picker";
 import { StatusBar } from "expo-status-bar";
-import { Root } from "@tycheg/reasonr-mobile";
-import { setPickFile } from "@tycheg/reasonr-std-mobile";
+import { Root } from "@reasonr/mobile";
+import { setPickFile } from "@reasonr/std-mobile";
 import { primitives } from "./catalog";
 
 // The drivers' documents: a photo from the camera or the gallery.

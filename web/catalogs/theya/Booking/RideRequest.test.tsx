@@ -4,7 +4,7 @@
 // its step.
 import { cleanup, fireEvent, render, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { renderOnScreen, testCommand, testScreen } from "@tycheg/reasonr-vite/testing";
+import { renderOnScreen, testCommand, testScreen } from "@reasonr/vite/testing";
 import type { Place } from "../../../types/Booking";
 import RideRequest from "./RideRequest";
 import { RideContext, type RideCtx } from "./ride";

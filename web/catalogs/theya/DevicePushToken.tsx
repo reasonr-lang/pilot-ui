@@ -3,7 +3,7 @@
 // company's push key, otherwise a token the device keeps.
 import { useContext, useEffect, useState } from "react";
 import { deviceToken, pushKey, subscription } from "../../lib/device";
-import { ScreenContext } from "@tycheg/reasonr-runtime";
+import { ScreenContext } from "@reasonr/runtime";
 import type { DevicePushTokenProps } from "../../types";
 import { TokenGate } from "./ui";
 

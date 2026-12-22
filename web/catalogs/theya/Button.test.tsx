@@ -2,7 +2,7 @@
 // sheet's summary it is the main, filled one.
 import { cleanup, fireEvent, render } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { testCommand } from "@tycheg/reasonr-vite/testing";
+import { testCommand } from "@reasonr/vite/testing";
 import Button from "./Button";
 import { MainAction } from "./ui";
 

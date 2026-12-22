@@ -9,7 +9,7 @@
 import { useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { Pressable, Text, View } from "react-native";
 import * as Location from "expo-location";
-import { labelProps, ScreenContext, tokens } from "@tycheg/reasonr-mobile";
+import { labelProps, ScreenContext, tokens } from "@reasonr/mobile";
 import type { RideRequestProps } from "../../types/Booking";
 import { useRide, type Point } from "./ride";
 

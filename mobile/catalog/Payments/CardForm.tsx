@@ -3,7 +3,7 @@
 // one of Stripe's test cards; Stripe's card field comes with the live
 // setup, as on the web.
 import { Pressable, Text, View } from "react-native";
-import { labelProps, tokens } from "@tycheg/reasonr-mobile";
+import { labelProps, tokens } from "@reasonr/mobile";
 import { testCards } from "../../lib/cards";
 import type { CardFormProps } from "../../types/Payments";
 

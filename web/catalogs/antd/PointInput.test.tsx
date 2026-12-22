@@ -12,9 +12,9 @@ vi.mock("maplibre-gl", () => {
 vi.mock("maplibre-gl/dist/maplibre-gl.css", () => ({}));
 vi.mock("maplibre-gl/dist/maplibre-gl-worker.mjs?url", () => ({ default: "/worker.mjs" }));
 
-import { primitives as std } from "@tycheg/reasonr-std-ui";
+import { primitives as std } from "@reasonr/std-ui";
 import own from "virtual:reasonr/primitives";
-import { ScreenContext, type RR, type ScreenEnv } from "@tycheg/reasonr-runtime";
+import { ScreenContext, type RR, type ScreenEnv } from "@reasonr/runtime";
 import PointInput from "./PointInput";
 import { moved, point } from "./pointMap";
 

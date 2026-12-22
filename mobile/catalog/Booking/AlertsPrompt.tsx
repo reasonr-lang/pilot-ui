@@ -6,7 +6,7 @@
 // not ask again while the app runs.
 import { useState } from "react";
 import { Pressable, Text, View } from "react-native";
-import { labelProps, tokens } from "@tycheg/reasonr-mobile";
+import { labelProps, tokens } from "@reasonr/mobile";
 import type { AlertsPromptProps } from "../../types/Booking";
 
 let declinedHere = false;

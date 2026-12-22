@@ -9,7 +9,7 @@ jest.mock("@maplibre/maplibre-react-native", () => {
   return { Map: box, Camera: () => null, GeoJSONSource: box, Layer: () => null, Marker: ({ id }: { id: string }) => <V testID={"pin:" + id} /> };
 });
 
-import { ScreenContext, type ScreenEnv } from "@tycheg/reasonr-mobile";
+import { ScreenContext, type ScreenEnv } from "@reasonr/mobile";
 import RideMap from "./RideMap";
 import { rr } from "../helpers";
 

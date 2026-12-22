@@ -1,6 +1,6 @@
 // The time left to a moment, ticking, in digits of one width.
 import { useEffect, useState } from "react";
-import { useT } from "@tycheg/reasonr-runtime";
+import { useT } from "@reasonr/runtime";
 import type { CountdownProps } from "../../types";
 
 export function left(ms: number): string {

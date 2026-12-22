@@ -2,7 +2,7 @@
 // for up to three values, a list for more.
 import { cleanup, fireEvent } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { renderOnScreen, testRR, testScreen } from "@tycheg/reasonr-vite/testing";
+import { renderOnScreen, testRR, testScreen } from "@reasonr/vite/testing";
 import Select from "./Select";
 
 afterEach(cleanup);
