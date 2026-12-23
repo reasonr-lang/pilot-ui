@@ -18,7 +18,7 @@ import { ScreenContext, type RR, type ScreenEnv } from "@reasonr/runtime";
 import PointInput from "./PointInput";
 import { moved, point } from "./pointMap";
 
-const rr: RR = { root: { "data-rr": "x" }, submit: {}, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}) };
+const rr: RR = { root: { "data-rr": "x" }, submit: {}, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}), holds: () => ({}), calls: () => ({}) };
 
 describe("Fareline PointInput", () => {
   it("is the platform's primitive, not the catalog's", () => {

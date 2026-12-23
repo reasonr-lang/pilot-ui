@@ -6,7 +6,7 @@ import own from "virtual:reasonr/primitives";
 import type { RR } from "@reasonr/runtime";
 import LocationReport from "./LocationReport";
 
-const rr: RR = { root: { "data-rr": "x" }, submit: { "data-rr": "s" }, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}) };
+const rr: RR = { root: { "data-rr": "x" }, submit: { "data-rr": "s" }, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}), holds: () => ({}), calls: () => ({}) };
 
 function props(over: Record<string, unknown> = {}) {
   return { submit: vi.fn().mockResolvedValue(true), busy: false, errors: [], errorNames: [], values: {}, setValue: vi.fn(), caption: "My position", children: [], rr, ...over };

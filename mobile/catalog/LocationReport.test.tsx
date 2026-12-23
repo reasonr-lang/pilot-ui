@@ -17,7 +17,7 @@ import * as Location from "expo-location";
 import LocationReport, { located, task } from "./LocationReport";
 
 const l = (s: string) => mobileHost.label(s);
-const rr: RR = { root: l("x"), submit: l("submit:x"), open: l("o"), more: l("m"), input: l, result: () => l("r"), item: () => l("i") };
+const rr: RR = { root: l("x"), submit: l("submit:x"), open: l("o"), more: l("m"), input: l, result: () => l("r"), item: () => l("i"), holds: () => l("h"), calls: () => l("c") };
 
 function props() {
   return { submit: jest.fn().mockResolvedValue(true), busy: false, errors: [], errorNames: [], values: {}, setValue: jest.fn(), caption: "My position", children: [], rr };

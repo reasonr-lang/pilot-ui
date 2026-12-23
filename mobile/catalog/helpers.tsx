@@ -7,5 +7,6 @@ export function rr(place: string): RR {
   return {
     root: l("place:" + place), submit: l("submit:" + place), open: l("open:" + place), more: l("more:" + place),
     input: (f) => l("input:" + place + "." + f), result: (v) => l("result:" + place, v), item: (row) => l("item:" + place + ":" + String((row as { id?: string }).id ?? "")),
+    holds: () => l("holds:" + place), calls: (p) => l("call:" + place + "." + p),
   };
 }
