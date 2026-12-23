@@ -14,7 +14,7 @@ module.exports = {
     name: a.name,
     slug: "fareline-" + app.toLowerCase(),
     scheme: a.scheme,
-    version: "0.8.0",
+    version: "0.8.1",
     orientation: "portrait",
     userInterfaceStyle: "light",
     extra: { app },
