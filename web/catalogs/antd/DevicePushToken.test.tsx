@@ -6,7 +6,7 @@ import own from "virtual:reasonr/primitives";
 import type { RR } from "@reasonr/runtime";
 import DevicePushToken, { deviceToken, storageKey } from "./DevicePushToken";
 
-const rr: RR = { root: { "data-rr": "x" }, submit: {}, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}) };
+const rr: RR = { root: { "data-rr": "x" }, submit: {}, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}), holds: () => ({}), calls: () => ({}) };
 
 function memory() {
   const m = new Map<string, string>();

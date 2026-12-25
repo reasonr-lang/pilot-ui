@@ -7,7 +7,7 @@ import own from "virtual:reasonr/primitives";
 import type { RR } from "@reasonr/runtime";
 import Softphone, { pbxConfig, type UAFactory } from "./Softphone";
 
-const rr: RR = { root: { "data-rr": "x" }, submit: {}, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}) };
+const rr: RR = { root: { "data-rr": "x" }, submit: {}, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}), holds: () => ({}), calls: () => ({}) };
 
 type Handler = (e: Record<string, unknown>) => void;
 

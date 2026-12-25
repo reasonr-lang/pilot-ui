@@ -6,7 +6,7 @@ import own from "virtual:reasonr/primitives";
 import type { RR } from "@reasonr/runtime";
 import CardForm, { testCards } from "./CardForm";
 
-const rr: RR = { root: { "data-rr": "x" }, submit: {}, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}) };
+const rr: RR = { root: { "data-rr": "x" }, submit: {}, open: {}, more: {}, input: () => ({}), result: () => ({}), item: () => ({}), holds: () => ({}), calls: () => ({}) };
 
 describe("Fareline CardForm", () => {
   it("is Payments' own primitive: in the registry by its full name", () => {
