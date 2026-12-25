@@ -4,7 +4,7 @@ import { mobileHost, type RR } from "@reasonr/mobile";
 import Money, { money } from "./Money";
 
 const l = (s: string) => mobileHost.label(s);
-const rr: RR = { root: l("x"), submit: l("s"), open: l("o"), more: l("m"), input: l, result: () => l("r"), item: () => l("i") };
+const rr: RR = { root: l("x"), submit: l("s"), open: l("o"), more: l("m"), input: l, result: () => l("r"), item: () => l("i"), holds: () => l("h"), calls: () => l("c") };
 
 describe("Money", () => {
   it("an amount in dollars", async () => {
