@@ -44,6 +44,16 @@ test-mobile: mobile-build
 	cd "$(PILOT_MODEL)" && reasonrd test --driver mobile --app $(CURDIR)/mobile/build/app.apk \
 	  --scheme $(if $(filter Rider,$(APP)),fareline,fareline-driver) src
 
+# The pilot's tests through the Driver app on an Android emulator and on an
+# iOS simulator, on this Mac (ci/android.sh, ci/ios.sh): a release runs
+# them in its acceptance stage when what the phone runs changed; GitHub
+# runs them only by hand (mobile.yml).
+.PHONY: android ios
+android:
+	ci/android.sh
+ios:
+	ci/ios.sh
+
 # The stages of continuous delivery (reasonr-release): commit — the fast
 # checks, no service, run before every commit by .githooks/pre-commit
 # (git config core.hooksPath .githooks) and first in a release, every
