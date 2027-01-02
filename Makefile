@@ -4,9 +4,9 @@
 # modules in the module cache. PILOT_MODEL=<a checkout of pilot-model> takes
 # another one. The web packages (@reasonr/*) come from npm.
 # reasonr from reasonr-compiler at COMPILER, reasonrd from reasonr-dist at REASONR.
-COMPILER ?= v0.8.2
-REASONR ?= v0.8.2
-MODEL ?= v0.8.2
+COMPILER ?= v0.8.3
+REASONR ?= v0.8.3
+MODEL ?= v0.8.3
 PILOT_MODEL ?= .deps/pilot-model
 export PILOT_MODEL := $(abspath $(PILOT_MODEL))
 
